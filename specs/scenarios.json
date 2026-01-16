@@ -1,6 +1,13 @@
 [
   {
+    "name": "mitigation_cb2024-300mt",
+    "variants": [{ "name": "mitigation_cb2024-300mt", "specs": null }]
+  },{
     "name": "bau_macc",
+    "variants": [{ "name": "bau_macc", "specs": null }]
+  },
+  {
+    "name": "bau_macc-full",
     "variants": [{ "name": "bau_macc", "specs": null }]
   },
   {
@@ -74,6 +81,10 @@
   {
     "name": "bau_macc-rsd",
     "variants": [{ "name": "bau_macc-rsd", "specs": null }]
+  },
+  {
+    "name": "bau_macc-RFHP",
+    "variants": [{ "name": "bau_macc-RFHP", "specs": null }]
   },
   {
     "name": "bau_macc-rsd-RSD-DH",
