@@ -39,16 +39,16 @@
     "variants": [{ "name": "bau_macc-tra-green-bus_bev", "specs": null }]
   },
   {
-    "name": "bau_macc-tra-green-car_bev",
-    "variants": [{ "name": "bau_macc-tra-green-car_bev", "specs": null }]
+    "name": "bau_macc-tra-car_bev",
+    "variants": [{ "name": "bau_macc-tra-car_bev", "specs": null }]
   },
   {
     "name": "bau_macc-tra-green-car_phev",
     "variants": [{ "name": "bau_macc-tra-green-car_phev", "specs": null }]
   },
   {
-    "name": "bau_macc-tra-green-truck_bev",
-    "variants": [{ "name": "bau_macc-tra-green-truck_bev", "specs": null }]
+    "name": "bau_macc-tra-truck_bev",
+    "variants": [{ "name": "bau_macc-tra-truck_bev", "specs": null }]
   },
   {
     "name": "bau_macc-tra-green-truck_fcv",
@@ -71,12 +71,12 @@
     "variants": [{ "name": "bau_macc-srv", "specs": null }]
   },
   {
-    "name": "bau_macc-srv-HP",
-    "variants": [{ "name": "bau_macc-srv-HP", "specs": null }]
+    "name": "bau_macc-pow-50pc-wof",
+    "variants": [{ "name": "bau_macc-pow-50pc-wof", "specs": null }]
   },
   {
-    "name": "bau_macc-srv-DH",
-    "variants": [{ "name": "bau_macc-srv-DH", "specs": null }]
+    "name": "bau_macc-pow-50pc-won",
+    "variants": [{ "name": "bau_macc-pow-50pc-won", "specs": null }]
   },
   {
     "name": "bau_macc-rsd",
